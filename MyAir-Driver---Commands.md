@@ -66,7 +66,7 @@ Standard Device Capability commands are marked with * in the command lists.
   </tr>
   <tr>
       <td>Set Count Down to On</td>
-      <td>Sets a wake timer when the AC unit is running.  Validation is performed to be within the expected range of 0-720 Minutes.  Setting the value to 0 removes wake timer.</td>
+      <td>Sets a wake timer when the AC unit is off.  Validation is performed to be within the expected range of 0-720 Minutes.  Setting the value to 0 removes wake timer.</td>
   </tr>
   <tr>
       <td>Set Heating Set Point *</td>
