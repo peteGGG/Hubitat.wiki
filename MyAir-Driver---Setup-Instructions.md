@@ -1,5 +1,3 @@
-# MyAir Driver - Setup Instructions
-
 There are 3 key steps to get the MyAir Driver up and running:
 1. Install the MyAir User Drivers
 2. Create a New Virtual Device
