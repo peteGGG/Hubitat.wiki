@@ -27,11 +27,13 @@ An overview of the steps involved:
 
 ## Perform initial preference configuration
 1. Configure the Device Preferences
-> a) My Air IP Address - this is what you obtained at the start of this process.  This will be managed in future releases by a User Application
-> b) Optional: Refresh interval in minutes - how often Hubitat updates details from the My Air System (This is not real time like the MyPlace App)
-> c) Optional: Default Fan setting - sets what the default fan speed is when using the Commands Auto and Fan circulate.  
-> d) Optional: Enable Debug Logging - can fill up the local log quickly and is used in troubleshooting of the Device Driver
-> e) Optional: My Air TCP Port - changing this setting will break the Driver.  This will be managed in future releases by a User Application
+<ul>
+<li>My Air IP Address - this is what you obtained at the start of this process.  This will be managed in future releases by a User Application</li>
+<li>Optional: My Air TCP Port - changing this setting will break the driver unless the MyAir Controller is on a different TCP port.  This will be managed in future releases by a User Application</li>
+<li>Optional: Refresh interval in minutes - how often Hubitat updates details from the My Air System (This is not real time like the MyPlace App)</li>
+<li>Optional: Default Fan setting - sets what the default fan speed is when using the Commands Auto and Fan circulate.</li>
+<li>Optional: Enable Debug Logging - can fill up the local log quickly and is used in troubleshooting of the Device Driver</li>
+</ul>
 2. Press Save Preferences
 
 Upon the first save, assuming that the IP address has been entered and the MyAir System responds to the Hubitat Hub, you will be able to control it.
