@@ -86,7 +86,9 @@ Standard Device Capability commands are marked with * in the command lists.
   </tr>
 </table>
 
-# My Zone Driver Functions
+# MyAir MyZone Driver Functions
+This is the driver for MyAir Zones, which have a Wireless Temperature Sensor and allow the AC unit to use the configured Zone as the Master Thermostat for the AC unit.
+
 <table>
   <tr>
      <th>Command</th>
@@ -147,6 +149,7 @@ Standard Device Capability commands are marked with * in the command lists.
 </table>
 
 # My Air Zone Driver Functions
+This is the driver for Standard Zones, which do not have a Wireless Temperature Sensor and only accepts On/off and adjustments to how much air is passed through the Zone.
 <table>
   <tr>
      <th>Command</th>
