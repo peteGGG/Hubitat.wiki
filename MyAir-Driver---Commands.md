@@ -58,10 +58,6 @@ Standard Device Capability commands are marked with * in the command lists.
   </tr>
   <tr>
       <td>Set Cooling Set Point *</td>
-      <td>Sets the cooling setpoint in degrees.  Validation is performed to be within the expected range of the AC Unit between 16-32°C</td>
-  </tr>
-  <tr>
-      <td>Set Cooling Set Point *</td>
       <td>Sets the cooling setpoint in degrees.  Validation is performed to be within the expected range of the AC Unit between 16-32°C.  As the Thermostat for the AC doesn't have separate Cooling or Heat points, it just sets the thermostat.</td>
   </tr>
   <tr>
@@ -81,11 +77,11 @@ Standard Device Capability commands are marked with * in the command lists.
       <td>Sets the MyZone or Thermostat zone for the AC.  Validation is performed on known MyZone Zones.</td>
   </tr>
   <tr>
-      <td>Set Thermostat Fan Mode</td>
+      <td>Set Thermostat Fan Mode*</td>
       <td>Sets the Fan Speed for the AC unit.  Existing Mode and Thermostat Value is maintained</td>
   </tr>
   <tr>
-      <td>Set Thermostat Mode</td>
+      <td>Set Thermostat Mode*</td>
       <td>Sets the Mode for the AC unit.  If the unit needs to be turned on as the set unit, it will.</td>
   </tr>
 </table>
@@ -141,11 +137,11 @@ Standard Device Capability commands are marked with * in the command lists.
       <td>Sets the Heat setpoint in degrees.  Validation is performed to be within the expected range of the AC Unit between 16-32°C.  If this device device is in MyZone Mode, it will set the master Thermostat.</td>
   </tr>
   <tr>
-      <td>Set Thermostat Fan Mode</td>
+      <td>Set Thermostat Fan Mode*</td>
       <td>Sets the Fan Speed for the master AC unit./td>
   </tr>
   <tr>
-      <td>Set Thermostat Mode</td>
+      <td>Set Thermostat Mode*</td>
       <td>Sets the Mode for the Zone being Off, On or MyZone.</td>
   </tr>
 </table>
